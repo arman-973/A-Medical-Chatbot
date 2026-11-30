@@ -68,7 +68,7 @@ An AI-powered medical information chatbot built with a **FastAPI** backend and a
 ## 📁 Project Structure
 
 ```
-MedicalChatbot/
+A-Medical-Chatbot/
 ├── backend/                    # FastAPI backend
 │   ├── main.py                 # Server entry point
 │   ├── requirements.txt        # Python dependencies (root-level)
@@ -134,8 +134,8 @@ ollama pull nomic-embed-text
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/arman-973/MedicalChatbot.git
-cd MedicalChatbot
+git clone https://github.com/arman-973/A-Medical-Chatbot.git
+cd A-Medical-Chatbot
 ```
 
 ### 2. Backend Setup
