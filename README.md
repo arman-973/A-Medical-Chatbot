@@ -134,7 +134,7 @@ ollama pull nomic-embed-text
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/tuhin1522/MedicalChatbot.git
+git clone https://github.com/arman-973/MedicalChatbot.git
 cd MedicalChatbot
 ```
 
